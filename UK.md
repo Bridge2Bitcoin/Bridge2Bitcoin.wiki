@@ -55,7 +55,7 @@ Despite the moderate complexity in setup, it does offer some advantages to the m
 
 - Technically more difficult to setup
 
-If a merchant goes with this option they will need assistance setting up from someone ask in the [Discord](https://discord.gg/xUUHvZnDkc) for advice to access our LNbits instance.
+If a merchant goes with this option they will need assistance setting up from someone, ask in the [Discord](https://discord.gg/xUUHvZnDkc) for advice to access our LNbits instance.
 
 ---
 
